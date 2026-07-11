@@ -1,0 +1,61 @@
+{
+  "brandIdentity": {
+    "brandName": "Allbirds",
+    "industry": "Sustainable Footwear & Apparel",
+    "brandPositioningSummary": "Comfortable, sustainable everyday shoes for conscious consumers.",
+    "productInfo": {
+      "primary": "Wool Runner sneakers",
+      "secondary": ["Tree Dashers", "apparel", "socks"]
+    },
+    "valueProposition": "Naturally derived materials that feel great and tread lighter on the planet.",
+    "offerSummary": "Carbon-neutral shipping and free returns.",
+    "communicationStyle": "Friendly, clear, optimistic",
+    "tone": "Warm and grounded",
+    "voice": "Conversational sustainability advocate",
+    "ctaPreference": "Shop the Wool Runner",
+    "brandColors": ["#2B4C3F", "#E8DCC8", "#FFFFFF"],
+    "fonts": ["Circular", "Helvetica Neue"],
+    "visualStyle": "Minimal Scandinavian lifestyle photography",
+    "geography": {
+      "country": "United States",
+      "primaryMarkets": ["US", "UK", "Australia"]
+    }
+  },
+  "idealClientProfiles": [
+    {
+      "name": "Eco Commuter Maya",
+      "avatarLabel": "Primary",
+      "summary": "Urban professional who wants comfort without compromising values.",
+      "age": "28-36",
+      "gender": "Female",
+      "incomeLevel": "Upper-middle",
+      "painPoints": ["Uncomfortable dress sneakers", "Greenwashing fatigue"],
+      "psychographics": ["Values sustainability", "Minimalist wardrobe", "Active lifestyle"],
+      "buyingMotivations": ["Comfort for long days", "Credible eco materials"],
+      "platformPreference": ["Instagram", "Email"],
+      "productFit": "Wool Runners for work-to-weekend",
+      "recommendedAdAngles": ["All-day comfort", "Planet-friendly materials"]
+    },
+    {
+      "name": "Weekend Runner Jordan",
+      "avatarLabel": "Secondary",
+      "summary": "Casual athlete seeking breathable everyday performance shoes.",
+      "age": "25-40",
+      "gender": "Male",
+      "incomeLevel": "Middle",
+      "painPoints": ["Sweaty synthetic shoes", "Bulky trainers"],
+      "psychographics": ["Health-conscious", "Practical spender"],
+      "buyingMotivations": ["Breathability", "Versatility"],
+      "platformPreference": ["YouTube", "TikTok"],
+      "productFit": "Tree Dashers",
+      "recommendedAdAngles": ["Light on feet", "Made from trees"]
+    }
+  ],
+  "competitorResearch": {
+    "creativeIntelligence": {
+      "creativeIntelligenceSummary": "Competitors lean on lifestyle UGC and material storytelling.",
+      "hookStyles": ["Material close-up", "Day-in-the-life comfort"],
+      "recommendedAdDirections": ["Show real commute moments", "Highlight carbon footprint"]
+    }
+  }
+}
